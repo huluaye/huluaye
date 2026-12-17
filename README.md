@@ -2,7 +2,7 @@
 - 👀 I’m interested in Software development projects
 - 🌱 I’m currently working at Premier Switch Solutions S.C(Financial Company)
 - 💞️ I’m working on Software development projects.
-- 📫 Email: huluaye@gmail.com | ayenew.huluka@pss-ethiopia.com
+- 📫 Email: huluaye@gmail.com
 
 <!---
 huluaye/ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
